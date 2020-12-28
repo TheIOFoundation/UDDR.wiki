@@ -1,5 +1,5 @@
 <a id="top"></a>
-![logo]https://user-images.githubusercontent.com/9198668/103220836-303c2900-495c-11eb-98d9-ad46f03516ae.png)
+![logo](https://user-images.githubusercontent.com/9198668/103220836-303c2900-495c-11eb-98d9-ad46f03516ae.png)
 
 ## NOTE: Welcome to the TIOF wiki! This section will be used for technical reference on TIOF's projects and is currently a work in progress.
 
