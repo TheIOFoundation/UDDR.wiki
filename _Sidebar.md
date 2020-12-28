@@ -9,22 +9,22 @@
 * [Roadmap][Roadmap]
 * [FAQ][FAQ]
 
-# <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Projects
+# <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Project
 * [General considerations][GeneralConsiderations]
-* [Projects Reference][ProjectsReference]
+* [Project Reference][ProjectsReference]
 
 
-# <img src="https://user-images.githubusercontent.com/9198668/100782824-f143b200-3447-11eb-9eb1-c4dcf06b83d7.jpg" alt="Funnels" title="Funnels" xwidth="100" height="15" /> Strategic
+# <img src="https://user-images.githubusercontent.com/9198668/100782824-f143b200-3447-11eb-9eb1-c4dcf06b83d7.jpg" alt="Funnels" title="Funnels" xwidth="100" height="15" /> Legal Document
 * [About][AboutStrategic]
 * [UDDR][UDDR]
 * [NFDR][NFDR]
 * [BHR in Tech][BiT]
 
-# <img src="https://user-images.githubusercontent.com/9198668/100782836-f3a60c00-3447-11eb-9273-1b65d8f020ff.jpg" alt="Back Office" title="Back Office" xwidth="100" height="15" /> Engagement
+# <img src="https://user-images.githubusercontent.com/9198668/100782836-f3a60c00-3447-11eb-9273-1b65d8f020ff.jpg" alt="Back Office" title="Back Office" xwidth="100" height="15" /> Technical Document
 * [About][AboutEngagement]
 * [TechUp][TU]
 
-# <img src="https://user-images.githubusercontent.com/9198668/94664656-bb962600-033d-11eb-87f6-d26358650532.png" alt="Database" title="Database" xwidth="100" height="15" /> Awareness
+# <img src="https://user-images.githubusercontent.com/9198668/94664656-bb962600-033d-11eb-87f6-d26358650532.png" alt="Database" title="Database" xwidth="100" height="15" /> DR SDK
 * [About][AboutAwareness]
 * [Project Lockdown][PLD]
 * [Stage Play][StagePlay]
