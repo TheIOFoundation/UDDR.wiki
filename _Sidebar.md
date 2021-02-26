@@ -8,6 +8,8 @@
 * [How to participate][HowParticipate]
 * [Roadmap][Roadmap]
 * [FAQ][FAQ]
+* [Media Kit][MediaKit]
+
 
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Project
 * [General considerations][GeneralConsiderations]
@@ -36,30 +38,21 @@
 * [Data & Privacy [>TIOF]][PoliciesDataPrivacy]
 * [Media [>TIOF]][PoliciesMedia]
 
-[home]: https://github.com/TheIOFoundation/TIOF/wiki
-[Princples]: https://github.com/TheIOFoundation/TIOF/wiki#tiofs-principles
-[Publications]: https://github.com/TheIOFoundation/TIOF/wiki#pubications
-[Events]: https://github.com/TheIOFoundation/TIOF/wiki#events
-[HowParticipate]: https://github.com/TheIOFoundation/TIOF/wiki/Join-TIOF
-[Roadmap]: https://github.com/TheIOFoundation/TIOF/wiki/Roadmap
-[FAQ]: https://github.com/TheIOFoundation/TIOF/wiki/FAQ
+[home]: https://github.com/TheIOFoundation/UDDR/wiki
+[Princples]: https://github.com/TheIOFoundation/UDDR/wiki#tiofs-principles
+[Publications]: https://github.com/TheIOFoundation/UDDR/wiki#pubications
+[Events]: https://github.com/TheIOFoundation/UDDR/wiki#events
+[HowParticipate]: https://github.com/TheIOFoundation/UDDR/wiki/Join-TIOF
+[Roadmap]: https://github.com/TheIOFoundation/UDDR/wiki/Roadmap
+[FAQ]: https://github.com/TheIOFoundation/UDDR/wiki/FAQ
+[MediaKit]: https://github.com/TheIOFoundation/UDDR/wiki/Media-Kit
 
 [GeneralConsiderations]: https://github.com/TheIOFoundation/TIOF/wiki/Dev-Guidelines
-[ProjectsReference]: https://github.com/TheIOFoundation/TIOF/wiki/Projects-Reference
+[ProjectsReference]: https://github.com/TheIOFoundation/UDDR/wiki/Projects-Reference
 [CICD]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/CI-CD-Guidelines
 [Documenting]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Documenting
 
-[AboutStrategic]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#strategic
-[UDDR]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#universal-declaration-of-digital-rights
-[NFDR]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#national-framework-on-digital-rights
-[BiT]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#business-and-human-rights-in-tech
 
-[AboutEngagement]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#engagement
-[TU]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#techup
-
-[AboutAwareness]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#awareness
-[PLD]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#project-lockdown
-[StagePlay]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#stage-play
 
 [PoliciesSummary]: https://github.com/TheIOFoundation/UDDR/wiki/Policies
 [PoliciesCodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
